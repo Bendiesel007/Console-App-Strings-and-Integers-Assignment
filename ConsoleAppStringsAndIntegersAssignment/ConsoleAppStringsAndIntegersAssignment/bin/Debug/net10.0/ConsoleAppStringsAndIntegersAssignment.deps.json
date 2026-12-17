@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ConsoleAppStringsAndIntegersAssignment/1.0.0": {
+        "runtime": {
+          "ConsoleAppStringsAndIntegersAssignment.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ConsoleAppStringsAndIntegersAssignment/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
